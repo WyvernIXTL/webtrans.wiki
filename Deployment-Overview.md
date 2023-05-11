@@ -1,5 +1,5 @@
 
-![simplifiedArchitecture_v2 0](https://github.com/WyvernIXTL/webtrans/assets/100924950/af2a095d-0d2b-403f-bb41-bbd3ae43cb15)
+![simplifiedArchitecture_v2 1](https://github.com/WyvernIXTL/webtrans/assets/100924950/e64b517e-3ec5-4220-afce-f02d1bc9bd40)
 
 
 * The user accesses the website, which is hosted on Server 1.
